@@ -1,0 +1,3 @@
+Keep tool functions small
+Check arguments before use
+Return errors as data
